@@ -1,0 +1,61 @@
+body{
+  margin: 0;
+  font-family: Arial;
+  background-color:beige;
+  height: 100%;
+}
+
+.navbar{
+  display: flex;
+  justify-content: space-around;
+  background-color:brown;
+  padding: 15px;
+}
+
+.navbar a{
+  color:white;
+  margin: 10px;
+  text-decoration: none;
+}
+
+.navbar a:hover{
+  color:pink;
+}
+
+.footer{
+  background-color: #222;
+  color:white;
+  text-align: center;
+  padding: 10px;
+  margin-top:300px;
+  align-items:flex-end;
+}
+
+.Home{
+  padding: 40px;
+  box-sizing: border-box;
+
+  .Home p{
+    font-size: medium;
+  }
+}
+
+.Education{
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+.Contacts{
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+.Skills{
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+.Weather{
+  padding: 40px;
+  box-sizing: border-box;
+}
